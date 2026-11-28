@@ -183,7 +183,7 @@ def graphique(titre, serie, couleur, kind = 'bar'):
 st.sidebar.header('Paramètres')
 Pages_indexes = list(range(1, 101))
 Pages = st.sidebar.selectbox('Nombre de pages à scraper', Pages_indexes)
-Choices = st.sidebar.selectbox('Options', ['Scraper avec BeautifulSoup', 'Télécharger les données',
+Choices = st.sidebar.selectbox('Options', ['Scraper avec Selenium', 'Télécharger les données',
                                            'Dashboard des données', "Évaluer l'application"])
 
 # 1. Scraper les données sur plusieurs pages
